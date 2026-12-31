@@ -37,6 +37,6 @@ Phần lớn việc trong các trang ngành dùng kỹ năng ở kho chung: [ai-
 
 ## Về kho này
 
-- Kho do David Trần Cường biên soạn: cố vấn định hướng và điều hành cho doanh nhân bằng giải pháp công nghệ và ứng dụng Artificial Intelligence (AI), đồng sáng lập công ty giải pháp công nghệ Veltrix. Trang: https://david.vn
+- Kho do David Trần biên soạn: Tư vấn giải pháp vận hành doanh nghiệp ổn định, vững mạnh và tiết kiệm, Founder của David Talk. Trang: https://david.vn
 - Đây là bản đầu tiên. Kỹ năng đã được kiểm cấu trúc và chạy thử với dữ liệu mẫu, chưa được kiểm trên mọi tình huống thật. Anh chị thấy chỗ sai hoặc cần thêm việc nào, xin mở một mục Issues trên kho.
 - Giấy phép MIT: anh chị được dùng, sửa và chia sẻ lại miễn phí.
